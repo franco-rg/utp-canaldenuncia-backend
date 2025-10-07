@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.autenticacion.web\\pages\\canaldenuncias\\denuncias\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|solutionrelative:caro.autenticacion.web\\pages\\canaldenuncias\\denuncias\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.autenticacion.web\\pages\\login\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|solutionrelative:caro.autenticacion.web\\pages\\login\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917B5B86-39CF-48D1-96DF-298B02242C9C}|CARO.DATOS.EVENTOS\\CARO.DATOS.EVENTOS.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.datos.eventos\\seg\\login\\controladoreventologuear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917B5B86-39CF-48D1-96DF-298B02242C9C}|CARO.DATOS.EVENTOS\\CARO.DATOS.EVENTOS.csproj|solutionrelative:caro.datos.eventos\\seg\\login\\controladoreventologuear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE81F271-CFCF-4B19-A3B4-7D2F9EE78CF8}|CARO.CONFIG\\CARO.CONFIG.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.config\\configuracionproyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE81F271-CFCF-4B19-A3B4-7D2F9EE78CF8}|CARO.CONFIG\\CARO.CONFIG.csproj|solutionrelative:caro.config\\configuracionproyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.autenticacion.web\\pages\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|solutionrelative:caro.autenticacion.web\\pages\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.autenticacion.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|solutionrelative:caro.autenticacion.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.autenticacion.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|solutionrelative:caro.autenticacion.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1763F3F5-65C6-48AB-8BE8-178743A2E769}|CARO.DATABASE\\CARO.DATABASE.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.database\\basedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1763F3F5-65C6-48AB-8BE8-178743A2E769}|CARO.DATABASE\\CARO.DATABASE.csproj|solutionrelative:caro.database\\basedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D00571CF-B968-4467-BA10-765EAAAA543B}|CARO.DATOS.CONSULTAS\\CARO.DATOS.CONSULTAS.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.datos.consultas\\canaldenuncias\\consultasdenuncias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D00571CF-B968-4467-BA10-765EAAAA543B}|CARO.DATOS.CONSULTAS\\CARO.DATOS.CONSULTAS.csproj|solutionrelative:caro.datos.consultas\\canaldenuncias\\consultasdenuncias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D00571CF-B968-4467-BA10-765EAAAA543B}|CARO.DATOS.CONSULTAS\\CARO.DATOS.CONSULTAS.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.datos.consultas\\canaldenuncias\\consultasconfiguracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D00571CF-B968-4467-BA10-765EAAAA543B}|CARO.DATOS.CONSULTAS\\CARO.DATOS.CONSULTAS.csproj|solutionrelative:caro.datos.consultas\\canaldenuncias\\consultasconfiguracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.autenticacion.web\\pages\\perfil\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|solutionrelative:caro.autenticacion.web\\pages\\perfil\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.autenticacion.web\\pages\\perfil\\forms\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|solutionrelative:caro.autenticacion.web\\pages\\perfil\\forms\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E71803-BD02-443C-8562-E6BDFDE4B637}|CARO.DATOS.MODELO\\CARO.DATOS.MODELO.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.datos.modelo\\com\\plantilla\\plantillamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4E71803-BD02-443C-8562-E6BDFDE4B637}|CARO.DATOS.MODELO\\CARO.DATOS.MODELO.csproj|solutionrelative:caro.datos.modelo\\com\\plantilla\\plantillamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|d:\\carpetas windows\\documentos\\caro\\erp-software\\caro.autenticacion.web\\pages\\comercial\\plantillas\\checklistplantilla\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD60ED87-01A9-4D9F-9F4F-937ABA1CB6AC}|CARO.AUTENTICACION.WEB\\CARO.AUTENTICACION.WEB.csproj|solutionrelative:caro.autenticacion.web\\pages\\comercial\\plantillas\\checklistplantilla\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\CanalDenuncias\\Denuncias\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CARO.AUTENTICACION.WEB\\Pages\\CanalDenuncias\\Denuncias\\Index.cshtml.cs",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\CanalDenuncias\\Denuncias\\Index.cshtml.cs",
+              "RelativeToolTip": "CARO.AUTENTICACION.WEB\\Pages\\CanalDenuncias\\Denuncias\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:34:23.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ControladorEventoLoguear.cs",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATOS.EVENTOS\\SEG\\LOGIN\\ControladorEventoLoguear.cs",
+              "RelativeDocumentMoniker": "CARO.DATOS.EVENTOS\\SEG\\LOGIN\\ControladorEventoLoguear.cs",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATOS.EVENTOS\\SEG\\LOGIN\\ControladorEventoLoguear.cs",
+              "RelativeToolTip": "CARO.DATOS.EVENTOS\\SEG\\LOGIN\\ControladorEventoLoguear.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAjwD8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:27:43.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Login\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CARO.AUTENTICACION.WEB\\Pages\\Login\\Index.cshtml.cs",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Login\\Index.cshtml.cs",
+              "RelativeToolTip": "CARO.AUTENTICACION.WEB\\Pages\\Login\\Index.cshtml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:26:42.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "CARO.AUTENTICACION.WEB\\Pages\\Login\\Index.cshtml",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Login\\Index.cshtml",
+              "RelativeToolTip": "CARO.AUTENTICACION.WEB\\Pages\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T17:26:40.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConfiguracionProyecto.cs",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.CONFIG\\ConfiguracionProyecto.cs",
+              "RelativeDocumentMoniker": "CARO.CONFIG\\ConfiguracionProyecto.cs",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.CONFIG\\ConfiguracionProyecto.cs",
+              "RelativeToolTip": "CARO.CONFIG\\ConfiguracionProyecto.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAYwEMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:05:57.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CARO.AUTENTICACION.WEB\\appsettings.Development.json",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\appsettings.Development.json",
+              "RelativeToolTip": "CARO.AUTENTICACION.WEB\\appsettings.Development.json",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-01T16:47:40.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\appsettings.json",
+              "RelativeDocumentMoniker": "CARO.AUTENTICACION.WEB\\appsettings.json",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\appsettings.json",
+              "RelativeToolTip": "CARO.AUTENTICACION.WEB\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-01T16:47:36.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseDatos.cs",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATABASE\\BaseDatos.cs",
+              "RelativeDocumentMoniker": "CARO.DATABASE\\BaseDatos.cs",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATABASE\\BaseDatos.cs",
+              "RelativeToolTip": "CARO.DATABASE\\BaseDatos.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowEkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:12:18.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConsultasDenuncias.cs",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATOS.CONSULTAS\\CANALDENUNCIAS\\ConsultasDenuncias.cs",
+              "RelativeDocumentMoniker": "CARO.DATOS.CONSULTAS\\CANALDENUNCIAS\\ConsultasDenuncias.cs",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATOS.CONSULTAS\\CANALDENUNCIAS\\ConsultasDenuncias.cs",
+              "RelativeToolTip": "CARO.DATOS.CONSULTAS\\CANALDENUNCIAS\\ConsultasDenuncias.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:12:02.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConsultasConfiguracion.cs",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATOS.CONSULTAS\\CANALDENUNCIAS\\ConsultasConfiguracion.cs",
+              "RelativeDocumentMoniker": "CARO.DATOS.CONSULTAS\\CANALDENUNCIAS\\ConsultasConfiguracion.cs",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATOS.CONSULTAS\\CANALDENUNCIAS\\ConsultasConfiguracion.cs",
+              "RelativeToolTip": "CARO.DATOS.CONSULTAS\\CANALDENUNCIAS\\ConsultasConfiguracion.cs",
+              "ViewState": "AgIAAHgAAAAA/v////8hwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:11:49.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Perfil\\forms\\Index.cshtml",
+              "RelativeDocumentMoniker": "CARO.AUTENTICACION.WEB\\Pages\\Perfil\\forms\\Index.cshtml",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Perfil\\forms\\Index.cshtml",
+              "RelativeToolTip": "CARO.AUTENTICACION.WEB\\Pages\\Perfil\\forms\\Index.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAFYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T03:05:06.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Perfil\\Index.cshtml",
+              "RelativeDocumentMoniker": "CARO.AUTENTICACION.WEB\\Pages\\Perfil\\Index.cshtml",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Perfil\\Index.cshtml",
+              "RelativeToolTip": "CARO.AUTENTICACION.WEB\\Pages\\Perfil\\Index.cshtml",
+              "ViewState": "AgIAAPsAAAAAAAAAAAAAAP0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T03:04:59.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlantillaModel.cs",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATOS.MODELO\\COM\\PLANTILLA\\PlantillaModel.cs",
+              "RelativeDocumentMoniker": "CARO.DATOS.MODELO\\COM\\PLANTILLA\\PlantillaModel.cs",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.DATOS.MODELO\\COM\\PLANTILLA\\PlantillaModel.cs",
+              "RelativeToolTip": "CARO.DATOS.MODELO\\COM\\PLANTILLA\\PlantillaModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:08:25.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Comercial\\Plantillas\\checklistPlantilla\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CARO.AUTENTICACION.WEB\\Pages\\Comercial\\Plantillas\\checklistPlantilla\\Index.cshtml.cs",
+              "ToolTip": "D:\\Carpetas Windows\\Documentos\\Caro\\ERP-SOFTWARE\\CARO.AUTENTICACION.WEB\\Pages\\Comercial\\Plantillas\\checklistPlantilla\\Index.cshtml.cs",
+              "RelativeToolTip": "CARO.AUTENTICACION.WEB\\Pages\\Comercial\\Plantillas\\checklistPlantilla\\Index.cshtml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowDQAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:07:33.425Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
